@@ -1,9 +1,12 @@
 import React from 'react';
+import Navbar from './Navbar';
+import Banner from './Banner';
 
 const Header = () => {
     return (
         <div>
-            <h1>This is following question no.1</h1>
+            <Navbar></Navbar>
+            <Banner></Banner>
         </div>
     );
 };
