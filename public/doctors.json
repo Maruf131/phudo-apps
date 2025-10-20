@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Ayesha Rahman",
+    "education": "MBBS, FCPS (Medicine)",
+    "speciality": "Internal Medicine",
+    "experience": "10 years",
+    "registrationNumber": "BMDC-45231",
+    "detailsRoute": "/doctors/1"
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Mahmud Hasan",
+    "education": "MBBS, MS (Orthopedics)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "8 years",
+    "registrationNumber": "BMDC-39127",
+    "detailsRoute": "/doctors/2"
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Farhana Islam",
+    "education": "MBBS, DGO (Gynecology)",
+    "speciality": "Gynecologist",
+    "experience": "12 years",
+    "registrationNumber": "BMDC-47856",
+    "detailsRoute": "/doctors/3"
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Imran Chowdhury",
+    "education": "MBBS, MD (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "15 years",
+    "registrationNumber": "BMDC-40312",
+    "detailsRoute": "/doctors/4"
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Nazia Karim",
+    "education": "MBBS, FCPS (Pediatrics)",
+    "speciality": "Child Specialist",
+    "experience": "9 years",
+    "registrationNumber": "BMDC-42987",
+    "detailsRoute": "/doctors/5"
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Nazia Karim",
+    "education": "MBBS, FCPS (Pediatrics)",
+    "speciality": "Child Specialist",
+    "experience": "9 years",
+    "registrationNumber": "BMDC-42987",
+    "detailsRoute": "/doctors/5"
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Imran Chowdhury",
+    "education": "MBBS, MD (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "15 years",
+    "registrationNumber": "BMDC-40312",
+    "detailsRoute": "/doctors/4"
+  },
+   {
+    "id": 8,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Imran Chowdhury",
+    "education": "MBBS, MD (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "15 years",
+    "registrationNumber": "BMDC-40312",
+    "detailsRoute": "/doctors/4"
+  },
+   {
+    "id": 9,
+    "image": "https://i.ibb.co.com/s9G42pRb/doctor-sample.png",
+    "name": "Dr. Ayesha Rahman",
+    "education": "MBBS, FCPS (Medicine)",
+    "speciality": "Internal Medicine",
+    "experience": "10 years",
+    "registrationNumber": "BMDC-45231",
+    "detailsRoute": "/doctors/1"
+  }
+]

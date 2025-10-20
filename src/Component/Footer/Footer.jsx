@@ -4,7 +4,7 @@ import logo from "../../assets/logo.png"
 import { FaFacebook, FaInstagram, FaGithub, FaTwitter} from "react-icons/fa";
 const Footer = () => {
     return (
-        <div className="bg-base-200 py-10">
+        <div className="bg-base-200 py-10 mt-5">
             <div className='flex items-center justify-center'>
                 <img className='size-10' src={logo} alt="" />
                 <a className="btn btn-ghost text-xl">Phudo </a>
